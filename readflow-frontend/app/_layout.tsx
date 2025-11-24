@@ -25,7 +25,7 @@ export default function RootLayout() {
     checkAuth();
   }, []);
 
-  // Wait until the layout is mounted and segments are available
+  // Wait until the layout is mounted and segments are available.
   useEffect(() => {
     if ((segments as string[]).length === 0) return;
     setIsReady(true);
